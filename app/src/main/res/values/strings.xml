@@ -1,0 +1,62 @@
+<resources>
+    <string name="elabe_app_name">Bsdex Advisory Point</string>
+
+    <!-- shared -->
+    <string name="elabe_price">£%1$.2f</string>
+    <string name="elabe_price_per_hour">£%1$.2f / per hour</string>
+
+    <!-- top bar titles -->
+    <string name="elabe_top_bar_home_title">App Title</string>
+    <string name="elabe_top_bar_bookings_title">Bookings</string>
+    <string name="elabe_top_bar_checkout_title">Checkout</string>
+    <string name="elabe_top_bar_settings_title">Settings</string>
+    <string name="elabe_top_bar_service_details_title">Details</string>
+
+    <!-- bottom bar navigation item titles -->
+    <string name="elabe_bottom_bar_nav_item_home_title">Home</string>
+    <string name="elabe_bottom_bar_nav_item_bookings_title">Bookings</string>
+    <string name="elabe_bottom_bar_nav_item_settings_title">Settings</string>
+
+    <!-- onboarding screen -->
+    <string name="elabe_page_1_title">Page 1 Title</string>
+    <string name="elabe_page_2_title">Page 2 Title</string>
+    <string name="elabe_page_3_title">Page 3 Title</string>
+    <string name="elabe_page_1_description">Page 1 Description</string>
+    <string name="elabe_page_2_description">Page 2 Description</string>
+    <string name="elabe_page_3_description">Page 3 Description</string>
+    <string name="elabe_next_button_title">Next</string>
+    <string name="elabe_start_button_title">Start</string>
+    <string name="elabe_skip_button_title">Skip</string>
+
+    <!-- home screen -->
+    <string name="elabe_services_state_empty_primary_text">No services available</string>
+    <string name="elabe_button_view_details_text">View Details</string>
+
+    <!-- service details -->
+    <string name="elabe_service_image_description">Service</string>
+    <string name="elabe_button_book_consultation_text">Book Consultation</string>
+    <string name="elabe_service_details_state_empty_primary_text">No information available about this service</string>
+
+    <!-- checkout screen -->
+    <string name="elabe_checkout_text_field_first_name">First Name</string>
+    <string name="elabe_checkout_text_field_last_name">Last Name</string>
+    <string name="elabe_checkout_text_field_email">Email</string>
+    <string name="elabe_button_confirm_booking_text">Confirm Booking</string>
+
+    <!-- bookings screen -->
+    <string name="elabe_bookings_state_empty_primary_text">You have no bookings yet</string>
+    <string name="elabe_booking_number">Booking #%1$s</string>
+    <string name="elabe_booking_customer">Customer: %1$s %2$s</string>
+
+    <!-- cancel booking dialog -->
+    <string name="elabe_cancel_booking_dialog_title">Cancel Booking?</string>
+    <string name="elabe_clear_card_dialog_text">Are you sure you want to cancel your booking?</string>
+
+    <!-- settings screen -->
+    <string name="elabe_settings_screen_company_label">Company</string>
+    <string name="elabe_settings_screen_version_label">Version</string>
+    <string name="elabe_settings_screen_customer_support_label">Customer Support</string>
+    <string name="elabe_company_name">Company Name</string>
+    <string name="elabe_app_version">1.0.0</string>
+    <string name="elabe_customer_support_link">https://website.org/</string>
+</resources>

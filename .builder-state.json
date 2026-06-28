@@ -1,0 +1,17 @@
+{
+  "phase": "scaffold_cloned",
+  "updated_at": "2026-06-28T07:16:57.942408+00:00",
+  "slug": "bsdex-advisory-point",
+  "type": "service",
+  "package": "bsdex.management.navigator",
+  "prefix": "ELABE",
+  "app_name": "Bsdex Advisory Point",
+  "task_gid": "1214146659697920",
+  "task_name": "GB GW2 C287 - отлега 7 дней",
+  "asana_url": "https://app.asana.com/1/1208304498069546/project/1211782465256228/task/1214146659697920",
+  "domain": "https://bsdeex.digital",
+  "company": "BSDEX LTD",
+  "repo_url": "https://github.com/ArtCode379/bsdex-advisory-point",
+  "quality_status": "not_run",
+  "build_status": "not_run"
+}
