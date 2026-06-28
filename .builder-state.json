@@ -1,6 +1,6 @@
 {
-  "phase": "scaffold_cloned",
-  "updated_at": "2026-06-28T07:16:57.942408+00:00",
+  "phase": "github_push_started",
+  "updated_at": "2026-06-28T07:34:49.922214+00:00",
   "slug": "bsdex-advisory-point",
   "type": "service",
   "package": "bsdex.management.navigator",
@@ -12,6 +12,15 @@
   "domain": "https://bsdeex.digital",
   "company": "BSDEX LTD",
   "repo_url": "https://github.com/ArtCode379/bsdex-advisory-point",
-  "quality_status": "not_run",
-  "build_status": "not_run"
+  "quality_status": "passed",
+  "build_status": "passed",
+  "icon_primary": "#1565C0",
+  "icon_status": "imagegen_session_extract",
+  "icon_error": "generate-icon.sh exited 1",
+  "quality_attempt": 1,
+  "quality_errors": 0,
+  "quality_result_file": "/tmp/bsdex-advisory-point/quality-result.txt",
+  "build_attempt": 1,
+  "build_exit_code": 0,
+  "build_result_file": "/tmp/bsdex-advisory-point/build-result.txt"
 }

@@ -1,0 +1,4 @@
+professional vector logo, bold #1565C0 lettering "BAP" combined with gear, shield, clipboard, calendar accent integrated into the design, white background, perfectly centered composition, all shapes complete and uncut, clean flat vector illustration, sharp and fully legible typography, commercial logo quality
+
+Negative prompt:
+gradient background, colored background, dark background, photo realistic, photograph, realistic rendering, 3D render, garbled text, illegible letters, deformed letterforms, letters only on plain background, monogram without graphics, off-center, cropped elements, incomplete shapes, blurry, low quality, pixelated, watermark, sketch, rough edges, drop shadow
