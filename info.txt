@@ -1,0 +1,6 @@
+name=Bsdex Advisory Point
+bundle=bsdex.management.navigator
+organization=BSDEX LTD
+alias=key
+pwd=TDc1k]q$:Ke-$$EU
+key-pwd=kQ)]MvZQ#0BL:S$r

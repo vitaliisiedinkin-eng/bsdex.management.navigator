@@ -1,7 +1,11 @@
 package bsdex.management.navigator.ui.composable.navigation
 
+import androidx.activity.compose.LocalActivity
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalView
+import androidx.core.view.WindowCompat
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
@@ -59,6 +63,18 @@ fun AppNavHost(
         }
 
         composable<NavRoute.Home> {
+            val (window, view) = LocalActivity.current?.window to LocalView.current
+            DisposableEffect(Unit) {
+                val insetsController =
+                    WindowCompat.getInsetsController(window!!, view)
+
+                insetsController.isAppearanceLightStatusBars = false
+                insetsController.isAppearanceLightNavigationBars = false
+
+                onDispose {
+                }
+            }
+
             HomeScreen(
                 onNavigateToServiceDetails = { serviceId: Int ->
                     navController.navigate(

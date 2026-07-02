@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
@@ -20,12 +21,15 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Analytics
+import androidx.compose.material.icons.filled.AutoGraph
+import androidx.compose.material.icons.filled.Assessment
 import androidx.compose.material.icons.filled.BusinessCenter
 import androidx.compose.material.icons.filled.CalendarMonth
 import androidx.compose.material.icons.filled.Groups
 import androidx.compose.material.icons.filled.ManageAccounts
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Speed
+import androidx.compose.material.icons.filled.List
 import androidx.compose.material3.AssistChip
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -35,6 +39,11 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
@@ -106,6 +115,8 @@ private fun ServicesPopulated(
     onNavigateToServiceDetails: (serviceId: Int) -> Unit,
 ) {
     val categories = services.map { it.category }.distinct()
+    var selectedCategory by remember { mutableStateOf<String?>(null) }
+    val filteredServices = selectedCategory?.let { cat -> services.filter { it.category == cat } } ?: services
 
     LazyColumn(
         modifier = modifier.fillMaxSize(),
@@ -122,9 +133,13 @@ private fun ServicesPopulated(
                 color = MaterialTheme.colorScheme.onSurface,
             )
             Spacer(modifier = Modifier.height(10.dp))
-            LazyRow(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            LazyRow(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 items(categories) { category ->
-                    CategoryCard(category = category, icon = iconForCategory(category))
+                    CategoryCard(
+                        category = category,
+                        selected = selectedCategory == category,
+                        onClick = { selectedCategory = if (selectedCategory == category) null else category }
+                    )
                 }
             }
         }
@@ -135,19 +150,11 @@ private fun ServicesPopulated(
                 color = MaterialTheme.colorScheme.onSurface,
             )
         }
-        items(services, key = { it.id }) { service ->
+        items(filteredServices, key = { it.id }) { service ->
             ServiceCard(
                 service = service,
                 onClick = { onNavigateToServiceDetails(service.id) },
             )
-        }
-        item {
-            Text(
-                text = "Knowledge base",
-                style = MaterialTheme.typography.titleMedium,
-                color = MaterialTheme.colorScheme.onSurface,
-            )
-            KnowledgeBase()
         }
     }
 }
@@ -191,27 +198,32 @@ private fun NextAvailableBanner(services: List<ServiceModel>) {
 }
 
 @Composable
-private fun CategoryCard(category: String, icon: ImageVector) {
+private fun CategoryCard(category: String, selected: Boolean, onClick: () -> Unit) {
     Card(
-        modifier = Modifier.size(width = 132.dp, height = 116.dp),
         shape = RoundedCornerShape(16.dp),
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
+        colors = CardDefaults.cardColors(
+            containerColor = if (selected) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surface
+        ),
         elevation = CardDefaults.cardElevation(defaultElevation = 1.dp),
+        onClick = onClick,
     ) {
         Column(
-            modifier = Modifier.padding(14.dp),
-            verticalArrangement = Arrangement.spacedBy(10.dp),
+            modifier = Modifier.padding(8.dp),
+            horizontalAlignment = Alignment.CenterHorizontally,
         ) {
             Icon(
-                imageVector = icon,
+                imageVector = iconForCategory(category),
                 contentDescription = null,
-                tint = MaterialTheme.colorScheme.primary,
-                modifier = Modifier.size(34.dp),
+                modifier = Modifier
+                    .padding(4.dp)
+                    .size(28.dp)
             )
+            Spacer(modifier = Modifier.height(8.dp))
             Text(
                 text = category,
-                style = MaterialTheme.typography.labelLarge,
-                maxLines = 2,
+                style = MaterialTheme.typography.labelMedium,
+                color = MaterialTheme.colorScheme.onSurface,
+                maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
             )
         }
@@ -270,39 +282,6 @@ private fun ServiceCard(service: ServiceModel, onClick: () -> Unit) {
     }
 }
 
-@Composable
-private fun KnowledgeBase() {
-    val articles = listOf(
-        "How executive scorecards turn strategy into accountable routines",
-        "What to review before launching an organizational redesign",
-        "A practical cadence for process optimization without disruption",
-    )
-    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        articles.forEach { article ->
-            Card(
-                shape = RoundedCornerShape(12.dp),
-                colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant),
-            ) {
-                Row(
-                    modifier = Modifier.padding(12.dp),
-                    verticalAlignment = androidx.compose.ui.Alignment.CenterVertically,
-                ) {
-                    Icon(
-                        imageVector = Icons.Default.Search,
-                        contentDescription = null,
-                        tint = MaterialTheme.colorScheme.primary,
-                    )
-                    Spacer(modifier = Modifier.width(10.dp))
-                    Text(
-                        text = article,
-                        style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.Medium),
-                        color = MaterialTheme.colorScheme.onSurface,
-                    )
-                }
-            }
-        }
-    }
-}
 
 private fun iconForCategory(category: String): ImageVector {
     return when {

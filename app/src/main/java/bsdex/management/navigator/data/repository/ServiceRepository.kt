@@ -15,7 +15,7 @@ class ServiceRepository {
             durationMinutes = 90,
             features = listOf("Leadership interview brief", "Strategic option map", "Prioritized 12-month roadmap", "Board-ready summary"),
             availableTime = listOf(java.time.LocalTime.of(9, 30), java.time.LocalTime.of(13, 0), java.time.LocalTime.of(16, 0)),
-            imageUrl = "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=80",
+            imageUrl = "https://images.unsplash.com/photo-1620325867502-221cfb5faa5f?auto=format&fit=crop&w=1200&q=80",
         ),
         ServiceModel(
             id = 2,
@@ -26,7 +26,7 @@ class ServiceRepository {
             durationMinutes = 75,
             features = listOf("Current-state structure scan", "Decision-rights assessment", "Role clarity recommendations", "Implementation sequence"),
             availableTime = listOf(java.time.LocalTime.of(10, 0), java.time.LocalTime.of(14, 30), java.time.LocalTime.of(17, 0)),
-            imageUrl = "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+            imageUrl = "https://images.unsplash.com/photo-1587440871875-191322ee64b0?auto=format&fit=crop&w=1200&q=80",
         ),
         ServiceModel(
             id = 3,
@@ -37,7 +37,7 @@ class ServiceRepository {
             durationMinutes = 90,
             features = listOf("Metric tree design", "Scorecard templates", "Review cadence model", "Adoption risk checklist"),
             availableTime = listOf(java.time.LocalTime.of(9, 0), java.time.LocalTime.of(12, 30), java.time.LocalTime.of(15, 30)),
-            imageUrl = "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=80",
+            imageUrl = "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80",
         ),
         ServiceModel(
             id = 4,
@@ -48,7 +48,7 @@ class ServiceRepository {
             durationMinutes = 60,
             features = listOf("Workflow diagnostic", "Waste and delay map", "Automation opportunity list", "Quick-win backlog"),
             availableTime = listOf(java.time.LocalTime.of(11, 0), java.time.LocalTime.of(15, 0), java.time.LocalTime.of(18, 0)),
-            imageUrl = "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1200&q=80",
+            imageUrl = "https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&w=1200&q=80",
         ),
         ServiceModel(
             id = 5,
@@ -59,7 +59,7 @@ class ServiceRepository {
             durationMinutes = 120,
             features = listOf("Governance maturity review", "Reporting flow assessment", "Control gap register", "Executive action plan"),
             availableTime = listOf(java.time.LocalTime.of(8, 30), java.time.LocalTime.of(13, 30), java.time.LocalTime.of(16, 30)),
-            imageUrl = "https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1200&q=80",
+            imageUrl = "https://images.unsplash.com/photo-1620221905485-86b2e9e1b594?auto=format&fit=crop&w=1200&q=80",
         ),
         ServiceModel(
             id = 6,
@@ -70,7 +70,7 @@ class ServiceRepository {
             durationMinutes = 60,
             features = listOf("Dashboard structure", "Metric dictionary", "Owner model", "Meeting agenda pack"),
             availableTime = listOf(java.time.LocalTime.of(10, 30), java.time.LocalTime.of(14, 0), java.time.LocalTime.of(17, 30)),
-            imageUrl = "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80",
+            imageUrl = "https://images.unsplash.com/photo-1600132806370-bf17e65e942f?auto=format&fit=crop&w=1200&q=80",
         ),
         ServiceModel(
             id = 7,
@@ -81,7 +81,7 @@ class ServiceRepository {
             durationMinutes = 75,
             features = listOf("Stakeholder heatmap", "Communication plan", "Adoption milestones", "Resistance response playbook"),
             availableTime = listOf(java.time.LocalTime.of(9, 30), java.time.LocalTime.of(12, 0), java.time.LocalTime.of(15, 0)),
-            imageUrl = "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80",
+            imageUrl = "https://images.unsplash.com/photo-1654931799020-ce7cf3f4a2c7?auto=format&fit=crop&w=1200&q=80",
         ),
         ServiceModel(
             id = 8,
@@ -92,7 +92,7 @@ class ServiceRepository {
             durationMinutes = 150,
             features = listOf("Session design", "Decision facilitation", "Priority scoring", "Owner and milestone register"),
             availableTime = listOf(java.time.LocalTime.of(10, 0), java.time.LocalTime.of(13, 0), java.time.LocalTime.of(16, 0)),
-            imageUrl = "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1200&q=80",
+            imageUrl = "https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1200&q=80",
         ),
         ServiceModel(
             id = 9,
@@ -103,7 +103,7 @@ class ServiceRepository {
             durationMinutes = 90,
             features = listOf("Readiness score", "Transition risk register", "People impact map", "Launch checklist"),
             availableTime = listOf(java.time.LocalTime.of(8, 0), java.time.LocalTime.of(12, 30), java.time.LocalTime.of(16, 30)),
-            imageUrl = "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+            imageUrl = "https://images.unsplash.com/photo-1769794370969-eee773593604?auto=format&fit=crop&w=1200&q=80",
         ),
         ServiceModel(
             id = 10,
@@ -114,7 +114,7 @@ class ServiceRepository {
             durationMinutes = 90,
             features = listOf("Improvement inventory", "Benefit and effort scoring", "Governance rhythm", "90-day execution portfolio"),
             availableTime = listOf(java.time.LocalTime.of(9, 0), java.time.LocalTime.of(13, 30), java.time.LocalTime.of(15, 30)),
-            imageUrl = "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1200&q=80",
+            imageUrl = "https://images.unsplash.com/photo-1686061592689-312bbfb5c055?auto=format&fit=crop&w=1200&q=80",
         ),
     )
 

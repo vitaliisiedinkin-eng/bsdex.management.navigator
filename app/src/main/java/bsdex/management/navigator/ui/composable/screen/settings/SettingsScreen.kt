@@ -54,25 +54,6 @@ fun SettingsScreenContent(modifier: Modifier = Modifier) {
                 value = stringResource(R.string.elabe_app_version),
             )
         }
-        SettingsSection(title = "Legal") {
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(vertical = 10.dp),
-                horizontalArrangement = Arrangement.spacedBy(12.dp),
-            ) {
-                Icon(
-                    imageVector = Icons.Default.Language,
-                    contentDescription = null,
-                    tint = MaterialTheme.colorScheme.primary,
-                )
-                Text(
-                    text = "Company website and customer support are opened in your browser.",
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
-            }
-        }
         Button(
             onClick = {
                 context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(supportUrl)))

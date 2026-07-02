@@ -19,6 +19,7 @@ import androidx.compose.material3.DatePicker
 import androidx.compose.material3.DatePickerDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.OutlinedTextFieldDefaults
@@ -109,11 +110,10 @@ private fun CheckoutContent(
     onEmailChanged: (String) -> Unit,
     onPlaceBookingButtonClick: () -> Unit,
 ) {
-    var phone by remember { mutableStateOf("") }
     var selectedDate by remember { mutableStateOf("") }
     var notes by remember { mutableStateOf("") }
     var showDatePicker by remember { mutableStateOf(false) }
-    val canConfirm = isButtonEnabled && phone.isNotBlank() && selectedDate.isNotBlank()
+    val canConfirm = isButtonEnabled && selectedDate.isNotBlank()
 
     Column(
         modifier = modifier
@@ -155,13 +155,6 @@ private fun CheckoutContent(
             modifier = Modifier.fillMaxWidth(),
         )
         CheckoutTextField(
-            input = phone,
-            onInputChange = { phone = it },
-            labelText = stringResource(R.string.elabe_checkout_text_field_phone),
-            modifier = Modifier.fillMaxWidth(),
-            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Phone),
-        )
-        CheckoutTextField(
             input = customerEmail,
             onInputChange = onEmailChanged,
             labelText = stringResource(R.string.elabe_checkout_text_field_email),
@@ -178,11 +171,13 @@ private fun CheckoutContent(
             enabled = false,
             label = { Text(text = stringResource(R.string.elabe_checkout_text_field_date)) },
             trailingIcon = {
-                Icon(
-                    imageVector = Icons.Default.CalendarMonth,
-                    contentDescription = null,
-                    tint = MaterialTheme.colorScheme.primary,
-                )
+                IconButton(onClick = { showDatePicker = true }) {
+                    Icon(
+                        imageVector = Icons.Default.CalendarMonth,
+                        contentDescription = "Choose date",
+                        tint = MaterialTheme.colorScheme.primary,
+                    )
+                }
             },
             colors = OutlinedTextFieldDefaults.colors(
                 disabledTextColor = MaterialTheme.colorScheme.onSurface,

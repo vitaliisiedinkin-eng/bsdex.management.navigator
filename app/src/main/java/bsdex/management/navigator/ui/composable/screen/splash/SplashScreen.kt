@@ -95,7 +95,7 @@ fun SplashScreenContent(
             horizontalAlignment = androidx.compose.ui.Alignment.CenterHorizontally,
         ) {
             Image(
-                painter = painterResource(R.drawable.elabe_ic_launcher_foreground),
+                painter = painterResource(R.drawable.icon),
                 contentDescription = stringResource(R.string.elabe_app_name),
                 modifier = Modifier
                     .size(112.dp)
